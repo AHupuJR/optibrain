@@ -1,0 +1,5 @@
+.DS_Store
+
+# Paper source and PDF must never be committed to this public repo.
+_NIPS2026__3297_LensAgent/
+_NIPS2026__3297_LensAgent.pdf
